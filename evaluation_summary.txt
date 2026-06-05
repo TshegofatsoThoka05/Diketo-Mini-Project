@@ -1,0 +1,25 @@
+Diketo Q-Learning Evaluation Summary
+========================================
+Rules profile: win_focused
+Episodes evaluated: 5000
+Best score achieved: 870
+Average score in final window: 185.60
+Average reward in final window: 348.96
+Average round in final window: 1.89
+Final round 1 completion rate: 71.0%
+Final rolling win rate: 0.0%
+
+Policy Analysis
+----------------------------------------
+Most common learned action: safe_pick
+States using most common action: 96
+safe_pick states: 96
+risky_pick states: 22
+multi_pick states: 14
+
+Model Limitations
+----------------------------------------
+This project is a simplified RL model of Diketo.
+Physical timing, hand movement, and local rule variations are represented as probabilities.
+Versus mode compares separate attempts by score rather than simulating a full shared-pit rule set.
+The win-focused profile uses reward shaping to prioritize survival and full-round completion.
